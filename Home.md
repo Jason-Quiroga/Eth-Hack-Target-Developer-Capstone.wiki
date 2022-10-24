@@ -1,4 +1,4 @@
-# Champlain College's Ethical Hacking Target Development Capstone
+# Ethical Hacking Target Development Capstone
 
 ## Michael
 [Vulnerability 1](https://github.com/Jason-Quiroga/Eth-Hack-Target-Developer-Capstone/wiki/Vulnerability-%231---Pinelli)
