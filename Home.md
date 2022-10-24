@@ -1,1 +1,10 @@
-Welcome to the Eth-Hack-Target-Developer-Capstone wiki!
+# Champlain College's Ethical Hacking Target Development Capstone
+
+## Michael
+[Vulnerability 1](https://github.com/Jason-Quiroga/Eth-Hack-Target-Developer-Capstone/wiki/Vulnerability-%231---Pinelli)
+
+## Jason
+[Vulnerability 2 - CuteNews](https://github.com/Jason-Quiroga/Eth-Hack-Target-Developer-Capstone/wiki/Quiroga-Vulnerability-2---CuteNews)
+
+
+## Robbie
