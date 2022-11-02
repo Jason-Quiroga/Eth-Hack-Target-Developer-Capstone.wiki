@@ -4,8 +4,11 @@
 [Vulnerability 1](https://github.com/Jason-Quiroga/Eth-Hack-Target-Developer-Capstone/wiki/Vulnerability-%231---Pinelli)
 
 ## Jason
+### Vulnerabilities
 [Vulnerability 1 - Helms Deep](https://github.com/Jason-Quiroga/Eth-Hack-Target-Developer-Capstone/wiki/Quiroga-Vulnerability-1--Helms-Deep)  
 [Vulnerability 2 - CuteNews](https://github.com/Jason-Quiroga/Eth-Hack-Target-Developer-Capstone/wiki/Quiroga-Vulnerability-2---CuteNews)
+### Resources
+[Jason's Resources](https://github.com/Jason-Quiroga/Eth-Hack-Target-Developer-Capstone/wiki/Quiroga-Developer-Resources)
 
 
 
