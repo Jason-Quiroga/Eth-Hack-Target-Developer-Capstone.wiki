@@ -8,7 +8,8 @@
 [Vulnerability 1 - Helms Deep](https://github.com/Jason-Quiroga/Eth-Hack-Target-Developer-Capstone/wiki/Quiroga-Vulnerability-1--Helms-Deep)  
 [Vulnerability 2 - CuteNews](https://github.com/Jason-Quiroga/Eth-Hack-Target-Developer-Capstone/wiki/Quiroga-Vulnerability-2---CuteNews)
 ### Resources
-[Jason's Resources](https://github.com/Jason-Quiroga/Eth-Hack-Target-Developer-Capstone/wiki/Quiroga-Developer-Resources)
+[Jason's Resources](https://github.com/Jason-Quiroga/Eth-Hack-Target-Developer-Capstone/wiki/Quiroga-Developer-Resources)  
+[Ideas](https://github.com/Jason-Quiroga/Eth-Hack-Target-Developer-Capstone/wiki/Quiroga-Ideas)
 
 
 
