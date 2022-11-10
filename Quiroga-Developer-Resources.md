@@ -25,3 +25,6 @@
 |    | Article detailing how to manage vcenter for education.                                                                                                                                                                                                                                                  |
 - https://www.cyberciti.biz/faq/how-to-configure-firewall-with-ufw-on-ubuntu-20-04-lts/
 - [How to make a DHCP server on ubuntu](https://www.linuxfordevices.com/tutorials/ubuntu/dhcp-server-on-ubuntu)
+- https://kalinull.medium.com/how-to-add-a-module-to-metasploit-from-exploit-db-d389c2a33f6d
+- https://www.hackingarticles.in/linux-privilege-escalation-using-suid-binaries/
+- https://www.hackingarticles.in/editing-etc-passwd-file-for-privilege-escalation/
