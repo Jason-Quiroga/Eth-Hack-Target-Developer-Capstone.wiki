@@ -6,6 +6,9 @@
 [Vulnerability 2](https://github.com/Jason-Quiroga/Eth-Hack-Target-Developer-Capstone/wiki/Vulnerability-%232---Pinelli)
 
 ## Jason
+# Abstract, Problem, and Purpose
+[Abstract, Problem, and Purpose Statement](https://github.com/Jason-Quiroga/Eth-Hack-Target-Developer-Capstone/wiki/Quiroga-Abstract-Problem-and-Purpose-Statement)
+
 ### Vulnerabilities
 [Vulnerability 1 - Helms Deep](https://github.com/Jason-Quiroga/Eth-Hack-Target-Developer-Capstone/wiki/Quiroga-Vulnerability-1--Helms-Deep)  
 [Vulnerability 2 - CuteNews](https://github.com/Jason-Quiroga/Eth-Hack-Target-Developer-Capstone/wiki/Quiroga-Vulnerability-2---CuteNews)
