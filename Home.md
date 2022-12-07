@@ -7,7 +7,7 @@
 ### Dependencies
 [Dependencies](https://github.com/Jason-Quiroga/Eth-Hack-Target-Developer-Capstone/wiki/Pinelli-Dependecies)
 
-
+### Vulnerabilities
 [Vulnerability 1](https://github.com/Jason-Quiroga/Eth-Hack-Target-Developer-Capstone/wiki/Vulnerability-%231---Pinelli)
 
 [Vulnerability 2](https://github.com/Jason-Quiroga/Eth-Hack-Target-Developer-Capstone/wiki/Vulnerability-%232---Pinelli)
