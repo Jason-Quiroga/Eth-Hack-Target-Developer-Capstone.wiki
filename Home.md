@@ -2,7 +2,7 @@
 
 ## Michael
 ### Abstract, Problem, and Purpose
-[Abstract, Problem, and Purpose Statement](https://github.com/Jason-Quiroga/Eth-Hack-Target-Developer-Capstone/wiki/Quiroga-Abstract-Problem-and-Purpose-Statement)
+[Abstract, Problem, and Purpose Statement](https://github.com/Jason-Quiroga/Eth-Hack-Target-Developer-Capstone/wiki/Pinelli-Abstract,-Problem-and-Purpose)
 
 ### Dependencies
 [Dependencies](https://github.com/Jason-Quiroga/Eth-Hack-Target-Developer-Capstone/wiki/Quiroga-Dependencies)
