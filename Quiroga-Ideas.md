@@ -1,1 +1,16 @@
 - Make the entire /etc directory readable
+- Work with a new flavor of linux
+  - Mess with global variables (ones tied with commands)
+- SE Linux
+  - Harden target box
+  - SE Linux helps protect yourself from you
+- Windows encryption in compression with ZIP files
+- PDF
+  - Provide with blank
+  - Submission scratching shows data that was input into it, so can see all of the fields that were entered.
+- Hide processes in linux (a running reverse shell?)
+- File permissions (777)
+- Whenever you're done, clean house because students can see your history
+  - In the history config, you can set it to capture history, but if you put a space in front of it, it doesn't capture it.
+  - Or don't mess with the history part, just put in the profile that every time they login, it wipes history.
+- LAMP - find a version of apache that's has vulns
