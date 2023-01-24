@@ -14,3 +14,4 @@
   - In the history config, you can set it to capture history, but if you put a space in front of it, it doesn't capture it.
   - Or don't mess with the history part, just put in the profile that every time they login, it wipes history.
 - LAMP - find a version of apache that's has vulns
+- Leave default PHP page vulnerable or leave it in a vulnerable folder that can be seen and changed.
