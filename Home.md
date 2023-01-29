@@ -26,3 +26,5 @@
 ### Resources
 [Jason's Resources](https://github.com/Jason-Quiroga/Eth-Hack-Target-Developer-Capstone/wiki/Quiroga-Developer-Resources)  
 [Ideas](https://github.com/Jason-Quiroga/Eth-Hack-Target-Developer-Capstone/wiki/Quiroga-Ideas)
+### Weekly Reflection
+[Capstone Implementation Weekly Reflection](https://github.com/Jason-Quiroga/Eth-Hack-Target-Developer-Capstone/wiki/Quiroga-Capstone-Implementation-Weekly-Reflection)
