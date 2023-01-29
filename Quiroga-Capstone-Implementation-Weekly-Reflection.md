@@ -3,7 +3,7 @@
 ### Week 1
 > 1/20/23   
 
-This week mainly consisted of getting back into the swing of things. Meetings were scheduled with Joe for the next three weeks, and Github was updated to properly display the sprints.
+This week mainly consisted of getting back into the swing of things. Our capstone class met initially on the first day to discuss what our plans were for this first semester, and to talk about what was required in each of these four sprints. Meetings were scheduled with Joe for the next three weeks, and Github was updated to properly display the sprints.
 ### Week 2
 > 1/29/23   
 
