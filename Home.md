@@ -20,12 +20,9 @@
 [Dependencies](https://github.com/Jason-Quiroga/Eth-Hack-Target-Developer-Capstone/wiki/Quiroga-Dependencies)
 
 ### Vulnerabilities
-[Vulnerability 1 - Helms Deep](https://github.com/Jason-Quiroga/Eth-Hack-Target-Developer-Capstone/wiki/Quiroga-Vulnerability-1--Helms-Deep)  
-[Vulnerability 2 - Longbottom (Cutenews)](https://github.com/Jason-Quiroga/Eth-Hack-Target-Developer-Capstone/wiki/Quiroga-Vulnerability-2---CuteNews)
+[Target 1 - Helms Deep](https://github.com/Jason-Quiroga/Eth-Hack-Target-Developer-Capstone/wiki/Quiroga-Vulnerability-1--Helms-Deep)  
+[Target 2 - Longbottom (Cutenews)](https://github.com/Jason-Quiroga/Eth-Hack-Target-Developer-Capstone/wiki/Quiroga-Vulnerability-2---CuteNews)  
+[Target 3](https://github.com/Jason-Quiroga/Eth-Hack-Target-Developer-Capstone/wiki/Target-3-(Sprint-1))
 ### Resources
 [Jason's Resources](https://github.com/Jason-Quiroga/Eth-Hack-Target-Developer-Capstone/wiki/Quiroga-Developer-Resources)  
 [Ideas](https://github.com/Jason-Quiroga/Eth-Hack-Target-Developer-Capstone/wiki/Quiroga-Ideas)
-
-
-
-## Robbie
