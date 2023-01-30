@@ -3,7 +3,6 @@
 ## Sprint 1
 
 ### Week 1  
-
 Fore this week I was figuring out plans for the semester and getting back into the college mindset. I updated GitHub and set my meetings with Joe.
 
 ### Week 2
