@@ -2,6 +2,7 @@
 This sprint I will be creating my third ethical hacking target. By the end of this sprint I will have a full functioning ova with build documentation and a video demonstration.
 
 # Objectives
+* Look into footholds and privilege escalations
 * Creating a working target for student in eth hack
 * Make a build document incase anything with ova goes wrong
 * Export the ova
