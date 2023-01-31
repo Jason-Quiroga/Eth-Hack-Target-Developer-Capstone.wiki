@@ -9,7 +9,7 @@ This sprint I will be creating my third ethical hacking target. By the end of th
 
 
 # Discrete Tasks
-[Target 3 ](https://github.com/users/Jason-Quiroga/projects/12)  
+[Target 3 ](https://github.com/users/Jason-Quiroga/projects/13/views/1)  
 
 # The Target
 - I have decided on doing a windows exploit and will update once foothold and priv esc is confirmed
