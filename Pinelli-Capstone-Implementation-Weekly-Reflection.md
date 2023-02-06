@@ -10,6 +10,6 @@ This week I met with Joe and talked about what I would be doing for the first sp
 
 
 ### Week 3
-This week was mainly planning and starting on my foothold. I'm currently in progress using a XSS exploit. Here I have been debating on a few different privilege escalations and will decide once I get my foothold going. After meeting with Devin the only specific requests he had was that for two of our submissions we do a windows one and an SQLi one. Next sprint will have something to do with SQLi for me.
+This week was mainly planning and starting on my foothold. I'm currently in progress using a XSS exploit. I have been debating on a few different privilege escalations and will decide once I get my foothold going. After meeting with Devin the only specific requests he had was that for two of our submissions we do a windows one and an SQLi one. Next sprint will have something to do with SQLi for me.
 
 ### Week 4
