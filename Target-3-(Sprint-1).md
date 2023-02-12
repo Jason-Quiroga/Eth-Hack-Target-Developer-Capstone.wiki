@@ -11,11 +11,17 @@ Key objectives for the sprint include:
 
 # Discrete Tasks
 Discrete tasks can be found in the [Target 3 Project](https://github.com/users/Jason-Quiroga/projects/8/views/1)  
-
+# References
+References can be found listed at the bottom of both the Penetration Test Report and the Build Documentation. References for those documents can also be found on the Master References Page located [here](https://docs.google.com/document/d/1UZIUHlMET8wX54lyD77Ml9SRKI_cTogadOptTpgK2Wc/edit?usp=sharing).
+# GitHub Kanban Board
+The Kanban board for this project can be found [here](https://github.com/users/Jason-Quiroga/projects/8/views/1).
 # The Target
 ## Foothold
-- Remote code execution on an apache web server [Exploit](https://www.exploit-db.com/exploits/50512) or [Exploit 2](https://www.exploit-db.com/exploits/50406) and [CVE-2021-41773](https://nvd.nist.gov/vuln/detail/CVE-2021-41773)
-- Anonymous allowed FTP server which has an admin account login for qdPM (Project Management PHP App). That login can be used for [CVE-2020-7246](https://nvd.nist.gov/vuln/detail/CVE-2020-7246), and the exploit can be found [here](https://www.exploit-db.com/exploits/50944).
+- Remote code execution on an apache web server using [this exploit](https://www.rapid7.com/db/modules/exploit/multi/http/apache_normalize_path_rce/) explained by Rapid7 pertaining to [CVE-2021-41773](https://nvd.nist.gov/vuln/detail/CVE-2021-41773).
 ## Privilege Escalation
-- Entire `/etc` directory can be read, including `/etc/shadow`. The student can then crack the password using hashcat.
-- Alternatively, the entire `/etc` directory can read _and_ edited, meaning the student can either crack the password for the associated root user _or_ they can create their own root user.
+- `/etc/shadow` and `/etc/passwd` are read writable for all users. This can allow for manipulation of users, and the creation of sudo users without needing root permissions.
+# Target 3 Documentation
+- [Target Development Documentation - Isengard](https://docs.google.com/document/d/1_vbKUa1W7JTXHowDeRCdDzGbQQa560OUKQmktB9zIEo/edit?usp=sharing)
+- [Penetration Test Report - Isengard](https://docs.google.com/document/d/1h7cQV2zwIGDXco4zJzrZUlHT3iMq8GOBqiW2QNgUkAU/edit?usp=sharing)
+- [Isengard Demo Video](https://drive.google.com/file/d/1W2HhiXTa9GylbrYmHVis9W1_wFpdAm3c/view?usp=sharing)
+- [Isengard OVA](https://drive.google.com/file/d/1gMEMKExf0IWAakNMQIhTYyejhapVgUhK/view?usp=sharing)
