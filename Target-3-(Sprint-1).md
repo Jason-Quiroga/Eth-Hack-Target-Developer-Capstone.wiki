@@ -10,7 +10,7 @@ Key objectives for the sprint include:
 * Compile a build document that contains specific notes on how to create this target from scratch.
 
 # Discrete Tasks
-Discrete tasks can be found in the [Target 3 Project](https://github.com/users/Jason-Quiroga/projects/8/views/1)  
+Discrete tasks can be found in the [Target 3 Project](https://github.com/users/Jason-Quiroga/projects/8/views/1)
 # References
 References can be found listed at the bottom of both the Penetration Test Report and the Build Documentation. References for those documents can also be found on the Master References Page located [here](https://docs.google.com/document/d/1UZIUHlMET8wX54lyD77Ml9SRKI_cTogadOptTpgK2Wc/edit?usp=sharing).
 # GitHub Kanban Board
