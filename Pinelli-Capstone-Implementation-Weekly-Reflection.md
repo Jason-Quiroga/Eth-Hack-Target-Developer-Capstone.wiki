@@ -13,3 +13,4 @@ This week I met with Joe and talked about what I would be doing for the first sp
 This week was mainly planning and starting on my foothold. I'm currently in progress using a XSS exploit. I have been debating on a few different privilege escalations and will decide once I get my foothold going. After meeting with Devin the only specific requests he had was that for two of our submissions we do a windows one and an SQLi one. Next sprint will have something to do with SQLi for me.
 
 ### Week 4
+This week was a bit rough, but I managed to pull through with a good target. I used a vulnerable version of cacti, which we have used in class before. Combine this with some metasploit and I was able to get a fully working target that might not be the easiest to get into, but could definitely be used for either eth hack 1 or 2. Overall, I call this a success!
