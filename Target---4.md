@@ -11,3 +11,7 @@ This fourth target is a continuation of the service capstone for Champlain Colle
 - Configure the system to include a point of initial foothold for the student
 - Configure the system to allow for a point of privilege escalation
 - Create an OVA of the finished target
+# Foothold
+- [EFS Easy Chat Server 3.1 - Password Disclosure](https://www.exploit-db.com/exploits/42153): Can be used to disclose ANY user's password, so we can have a normal user that reuses their password on the actual system. Will probably have to use RDP to login to the system instead of SSH.
+# Privesc
+- [Iperius Backup 6.1.0 - Privilege Escalation](https://www.exploit-db.com/exploits/46863) - No associated CVE, but is manually done and allows the user to run a netcat session to gain a reverse shell on their attacking system. This shell will be either the Administrator or System user.
