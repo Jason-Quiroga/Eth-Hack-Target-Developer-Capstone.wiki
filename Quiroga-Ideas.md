@@ -16,6 +16,7 @@
 - LAMP - find a version of apache that's has vulns
 - Leave default PHP page vulnerable or leave it in a vulnerable folder that can be seen and changed.
 ~Linux Kernel Priv Esc w/ Netfilter? [CVE-2021-22555](https://nvd.nist.gov/vuln/detail/CVE-2021-22555) and [Exploit](https://www.exploit-db.com/exploits/50135)~ **SAVE FOR LATER**
+- Cron Job runs a script as root with the script being read/writable?
 
 
 # Windows
