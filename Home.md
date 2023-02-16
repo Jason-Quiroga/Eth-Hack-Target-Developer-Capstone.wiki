@@ -12,6 +12,8 @@
 
 [Vulnerability 2](https://github.com/Jason-Quiroga/Eth-Hack-Target-Developer-Capstone/wiki/Vulnerability-%232---Pinelli)
 
+[Vulnerability 3](https://github.com/Jason-Quiroga/Eth-Hack-Target-Developer-Capstone/wiki/Vulnerability-%233---Pinelli)
+
 ## Jason
 ### Abstract, Problem, and Purpose
 [Abstract, Problem, and Purpose Statement](https://github.com/Jason-Quiroga/Eth-Hack-Target-Developer-Capstone/wiki/Quiroga-Abstract-Problem-and-Purpose-Statement)
