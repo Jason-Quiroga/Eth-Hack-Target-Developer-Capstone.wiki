@@ -14,3 +14,9 @@ This week was mainly planning and starting on my foothold. I'm currently in prog
 
 ### Week 4
 This week was a bit rough, but I managed to pull through with a good target. I used a vulnerable version of cacti, which we have used in class before. Combine this with some metasploit and I was able to get a fully working target that might not be the easiest to get into, but could definitely be used for either eth hack 1 or 2. Overall, I call this a success!
+
+### Week 5
+Met with Devin to show him our first sprint and explain plans for sprint #2. Im going to go back and re-try the windows vulnerabilities this time around.
+
+### Week 6
+Started working on getting different foothold working and am still in the progress of finding/deciding on which one to use as I go through them.
