@@ -18,3 +18,6 @@ This week flew by quickly and was a bit rushed. I started work on the VM and dec
 ## Sprint 2
 ### Week 1
 This week was very productive in a managerial-sense. I met with both Devin and Joe to discuss this target, and Devin gave me the go-ahead with my initial idea. I'm planning on doing a windows box with a password-reuse vulnerability for the foothold using an exploit with Easy Chat Server. Then, the attacker can escalate their privileges through Iperius Backup, which will allow them to get a shell as either System or Administrator. I updated a few tasks in my Kanban Board, and added some minor tasks as well. Next week, I will begin work on setting up the VM, as I've never set up a windows VM before.
+
+### Week 2
+This week I got to work on my environment. I created a windows VM and provisioned it so that it successfully works on my Range network. I was initially a bit hesitant about doing a windows environment, as I've never done one before. However, I was able to create it without much issue. Next week will be implementing EasyChat and Iperius Backup, and finish off my VM and documentation.
