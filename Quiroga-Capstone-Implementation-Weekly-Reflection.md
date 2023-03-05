@@ -21,3 +21,6 @@ This week was very productive in a managerial-sense. I met with both Devin and J
 
 ### Week 2
 This week I got to work on my environment. I created a windows VM and provisioned it so that it successfully works on my Range network. I was initially a bit hesitant about doing a windows environment, as I've never done one before. However, I was able to create it without much issue. Next week will be implementing EasyChat and Iperius Backup, and finish off my VM and documentation.
+
+### Week 3
+This was the final week to work on this target, and I was successfully able to complete it, and this target went very well in my opinion. I started work on this project earlier than I did the previous, and that gave me more time to iron out kinks and work through any issues that I had. The biggest challenge I faced was actually Windows Defender and having it do its job too well. I spent almost two hours trying different methods of disabling it, but only finally got it working after modifying the registry and adding a few options to disable it. Overall, though, I'm very proud of this target and what I accomplished. To take this target, it isn't just about running a script and having the computer do it for you - with the Iperius vulnerability, you actually have to create files and do the exploiting yourself, which I thought was pretty cool and unique.
