@@ -20,3 +20,6 @@ Met with Devin to show him our first sprint and explain plans for sprint #2. Im 
 
 ### Week 6
 Started working on getting different foothold working and am still in the progress of finding/deciding on which one to use as I go through them.
+
+### Week 7
+This week was the bulk of the work. I had to try so many footholds, due to many of them not working how I would want them to for a student to use them and figure out. Once I got one working though it was pretty smooth sailing, with most of the work being done and there is definitely more than one priv esc on the system. I will leave that up to the students to choose how they do so, but I used a metasploit module since it was straightforward. I'm glad I was able to get a windows vulnerable system added, since my last one were not the best.
