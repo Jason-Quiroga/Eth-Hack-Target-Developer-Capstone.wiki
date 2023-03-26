@@ -24,7 +24,7 @@
 ### Vulnerabilities
 [Target 1 - Helms Deep](https://github.com/Jason-Quiroga/Eth-Hack-Target-Developer-Capstone/wiki/Quiroga-Vulnerability-1--Helms-Deep)  
 [Target 2 - Longbottom (Cutenews)](https://github.com/Jason-Quiroga/Eth-Hack-Target-Developer-Capstone/wiki/Quiroga-Vulnerability-2---CuteNews)  
-[Target 3 - Isengard](https://github.com/Jason-Quiroga/Eth-Hack-Target-Developer-Capstone/wiki/Target-3-(Sprint-1))  
+[Target 3 - Isengard](https://github.com/Jason-Quiroga/Eth-Hack-Target-Developer-Capstone/wiki/Quiroga-Vulnerability-3-Isengard)  
 [Target 4 - Hobbiton](https://github.com/Jason-Quiroga/Eth-Hack-Target-Developer-Capstone/wiki/Target---4)
 ### Resources
 [Jason's Resources](https://github.com/Jason-Quiroga/Eth-Hack-Target-Developer-Capstone/wiki/Quiroga-Developer-Resources)  
