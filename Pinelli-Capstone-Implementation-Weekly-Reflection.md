@@ -15,6 +15,7 @@ This week was mainly planning and starting on my foothold. I'm currently in prog
 ### Week 4
 This week was a bit rough, but I managed to pull through with a good target. I used a vulnerable version of cacti, which we have used in class before. Combine this with some metasploit and I was able to get a fully working target that might not be the easiest to get into, but could definitely be used for either eth hack 1 or 2. Overall, I call this a success!
 
+## Sprint 2
 ### Week 5
 Met with Devin to show him our first sprint and explain plans for sprint #2. Im going to go back and re-try the windows vulnerabilities this time around.
 
@@ -23,3 +24,10 @@ Started working on getting different foothold working and am still in the progre
 
 ### Week 7
 This week was the bulk of the work. I had to try so many footholds, due to many of them not working how I would want them to for a student to use them and figure out. Once I got one working though it was pretty smooth sailing, with most of the work being done and there is definitely more than one priv esc on the system. I will leave that up to the students to choose how they do so, but I used a metasploit module since it was straightforward. I'm glad I was able to get a windows vulnerable system added, since my last one were not the best.
+
+## Sprint 3
+### Week 8
+This week was mainly just researching and finding a few possibilities for foothold, since most of the time I need to go through a few of them before I find one I am satisfied with.
+
+###Week 9
+I started to test a few of the footholds and am not 100% sure which one I am going to sue as a still have a few I will be testing. Hopefully, after this week I will have my foothold done and I can start the priv esc part.
