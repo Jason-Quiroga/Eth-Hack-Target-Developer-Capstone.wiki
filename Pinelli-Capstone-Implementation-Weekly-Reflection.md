@@ -29,5 +29,5 @@ This week was the bulk of the work. I had to try so many footholds, due to many 
 ### Week 8
 This week was mainly just researching and finding a few possibilities for foothold, since most of the time I need to go through a few of them before I find one I am satisfied with.
 
-###Week 9
+### Week 9
 I started to test a few of the footholds and am not 100% sure which one I am going to sue as a still have a few I will be testing. Hopefully, after this week I will have my foothold done and I can start the priv esc part.
