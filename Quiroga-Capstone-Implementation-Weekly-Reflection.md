@@ -31,3 +31,6 @@ This was the first week for the target, and in it, Mike and I discussed what we 
 
 ### Week 2
 This week was mostly housekeeping and catching up on assignments. Joe forgot to post the modules for this sprint, so I ended up having to complete two weeks worth of assignments this week. I also started researching SQLi vulnerabilities for Linux machines, and for any other sort of fun privilege escalation exploits I could find. I continued work on my Kanban board for this sprint and updating those, as well as updating the Wiki to allow for better readability of my section.
+
+### Week 3
+This week was the last week, so it obviously required completing the whole box and all of the tasks. I did just that, and did not run into too many problems. I'd say my biggest problem was actually editing the PHP code of the webapp, as I was not too well versed in php code. However, I was able to do it and gained some knowledge of that by doing so. Overall, I'm happy with how this target came out and wouldn't change anything. The other thing that might have some valid criticism to it is that I didn't include a very SQLi heavy exploit, but I'm still happy with what I did.
