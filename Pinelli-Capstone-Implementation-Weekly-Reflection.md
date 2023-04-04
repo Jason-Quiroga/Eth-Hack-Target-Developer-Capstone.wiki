@@ -31,3 +31,6 @@ This week was mainly just researching and finding a few possibilities for footho
 
 ### Week 9
 I started to test a few of the footholds and am not 100% sure which one I am going to sue as a still have a few I will be testing. Hopefully, after this week I will have my foothold done and I can start the priv esc part.
+
+### Week 10
+This week was a lot of trial and error as the last week usually is. I was happy with my SQLI attack and think it differs from my previous targets. I was also happy that there are two ways to approach my foothold. One with a python script that might be easier to find, but also with a metasploit module. I think it will be interesting to see how students approach this based on their experience levels.
