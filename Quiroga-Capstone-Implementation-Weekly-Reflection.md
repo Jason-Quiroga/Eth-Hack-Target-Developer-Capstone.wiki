@@ -34,3 +34,7 @@ This week was mostly housekeeping and catching up on assignments. Joe forgot to 
 
 ### Week 3
 This week was the last week, so it obviously required completing the whole box and all of the tasks. I did just that, and did not run into too many problems. I'd say my biggest problem was actually editing the PHP code of the webapp, as I was not too well versed in php code. However, I was able to do it and gained some knowledge of that by doing so. Overall, I'm happy with how this target came out and wouldn't change anything. The other thing that might have some valid criticism to it is that I didn't include a very SQLi heavy exploit, but I'm still happy with what I did.
+
+## Sprint 4
+### Week 1
+This week mainly consisted of meetings, planning, and Wiki updates. I met with Mike and Devin to discuss our previous target and what are plans are for this one. Since it's our last and we did the two footholds that Devin asked of us, he's letting us finish off this capstone with any kind of box we want. Because of this, I'm most likely going to do a Linux box, as that's what I'm most comfortable with. I also created a new wiki page for Target 6. Next week is capstone symposium, so my plan is to work on my poster for that and start work on this target.
