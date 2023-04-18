@@ -41,3 +41,6 @@ This week mainly consisted of meetings, planning, and Wiki updates. I met with M
 
 ### Week 2
 This week I finally finished creating the poster for the capstone symposium. I sent it off to the event center to print, and picked it up shortly after. Week three will involve starting and finishing the target.
+
+### Week 3
+Overall this sprint was a bit rushed, as it was the last one and coincided with when the capstone symposium was. I think it's a fun target to try and break into, but it's really not that complicated. If I had maybe a week more, I might have added something additional or chosen a different foothold / privsec, but with the time I was given, I'm happy with it.
