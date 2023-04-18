@@ -38,3 +38,6 @@ This week was the last week, so it obviously required completing the whole box a
 ## Sprint 4
 ### Week 1
 This week mainly consisted of meetings, planning, and Wiki updates. I met with Mike and Devin to discuss our previous target and what are plans are for this one. Since it's our last and we did the two footholds that Devin asked of us, he's letting us finish off this capstone with any kind of box we want. Because of this, I'm most likely going to do a Linux box, as that's what I'm most comfortable with. I also created a new wiki page for Target 6. Next week is capstone symposium, so my plan is to work on my poster for that and start work on this target.
+
+### Week 2
+This week I finally finished creating the poster for the capstone symposium. I sent it off to the event center to print, and picked it up shortly after. Week three will involve starting and finishing the target.
