@@ -34,3 +34,13 @@ I started to test a few of the footholds and am not 100% sure which one I am goi
 
 ### Week 10
 This week was a lot of trial and error as the last week usually is. I was happy with my SQLI attack and think it differs from my previous targets. I was also happy that there are two ways to approach my foothold. One with a python script that might be easier to find, but also with a metasploit module. I think it will be interesting to see how students approach this based on their experience levels.
+
+## Sprint 4
+### Week 11
+This week I mainly searched for foothold and made a list of them to try. I did start to implement a few of them and see which ones worked, but this will continue into week 12.
+
+### Week 12
+This week I got a foothold to my liking, although I will still be testing the last few to see if they are better than the one I am currently using. I have also started on some priv esc.
+
+### Week 13
+This week I decided on my foothold and am still working to see which priv esc I will be using. I still have a handful to go through and see which ones work.
