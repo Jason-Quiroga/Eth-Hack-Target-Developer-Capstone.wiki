@@ -9,7 +9,7 @@ During this sprint, I will be creating my sixth and final ethical hacking target
 
 
 # Discrete Tasks
-[Target 6 ](https://github.com/users/Jason-Quiroga/projects/14/views/1)  
+[Target 6 ](https://github.com/users/Jason-Quiroga/projects/15/views/1)  
 
 # The Target
 - I will using an ubuntu machine. Although I might switch it to windows depending on how much time and the foothold I decide to use.
