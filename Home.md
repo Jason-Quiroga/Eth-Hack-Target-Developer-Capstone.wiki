@@ -1,20 +1,4 @@
 # Ethical Hacking Target Development Capstone
-
-## Michael
-### Abstract, Problem, and Purpose
-[Abstract, Problem, and Purpose Statement](https://github.com/Jason-Quiroga/Eth-Hack-Target-Developer-Capstone/wiki/Pinelli-Abstract,-Problem-and-Purpose)
-
-### Dependencies
-[Dependencies](https://github.com/Jason-Quiroga/Eth-Hack-Target-Developer-Capstone/wiki/Pinelli-Dependecies)
-
-### Vulnerabilities
-[Vulnerability 1](https://github.com/Jason-Quiroga/Eth-Hack-Target-Developer-Capstone/wiki/Vulnerability-%231---Pinelli)
-
-[Vulnerability 2](https://github.com/Jason-Quiroga/Eth-Hack-Target-Developer-Capstone/wiki/Vulnerability-%232---Pinelli)
-
-[Vulnerability 3](https://github.com/Jason-Quiroga/Eth-Hack-Target-Developer-Capstone/wiki/Vulnerability-%233---Pinelli)
-
-## Jason
 ### Abstract, Problem, and Purpose
 [Abstract, Problem, and Purpose Statement](https://github.com/Jason-Quiroga/Eth-Hack-Target-Developer-Capstone/wiki/Quiroga-Abstract-Problem-and-Purpose-Statement)
 
